@@ -1,0 +1,8 @@
+{
+  "name": "AI Mock Interviewer",
+  "description": "A realistic live mock interview platform powered by Gemini Live API. Upload your resume and practice with an AI interviewer that sees, hears, and evaluates you in real-time.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
